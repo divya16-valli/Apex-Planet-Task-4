@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Product Listing</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<a href="index.html" class="logo">
+
+Divya Portfolio
+
+</a>
+
+<nav class="navbar">
+
+<a href="index.html">Portfolio</a>
+
+<a href="todo.html">To-Do</a>
+
+<a href="products.html" class="active">Products</a>
+
+</nav>
+
+</header>
+
+<section style="margin-top:120px;">
+
+<h2 class="heading">
+
+Product <span>Store</span>
+
+</h2>
+
+<div class="controls">
+
+<input
+type="text"
+id="search"
+placeholder="Search Product...">
+
+<select id="category">
+
+<option value="All">All Categories</option>
+
+<option value="Laptop">Laptop</option>
+
+<option value="Phone">Phone</option>
+
+<option value="Accessories">Accessories</option>
+
+</select>
+
+<select id="sort">
+
+<option value="default">Sort By</option>
+
+<option value="low">Price: Low to High</option>
+
+<option value="high">Price: High to Low</option>
+
+</select>
+
+</div>
+
+<div id="productContainer" class="product-container">
+
+</div>
+
+</section>
+
+<script src="js/products.js"></script>
+
+</body>
+
+</html>
